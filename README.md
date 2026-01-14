@@ -1,4 +1,4 @@
-# uth-ear-book-dataset
+# Otoscopy AI Dataset: uth-ear-book-dataset
 
 This project provided annotation for ear disease from otoscopic images in the book https://med.uth.edu/orl/online-ear-disease-photo-book/.
 
